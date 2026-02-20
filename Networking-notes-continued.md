@@ -1,0 +1,2 @@
+2/20/26: lab 6.1
+In packet tracer I can't figure out how to properly connect the two Mumbai switches to the Mumbai router. I looked up tutorials but the commands don't work because 172.16.0.0 overlaps with seria10/1/0 which is how the router was originally. I didn't make this router from scratch it was given to me and set up by my teacher. 
