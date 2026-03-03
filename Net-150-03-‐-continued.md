@@ -9,3 +9,9 @@ put the rest of the ones in a table like this:
 2/24/26:
 In a paragraph or two, describe in your own words how traceroute finds the path of routers between a source and destination IP:
 Traceroute sends out pings/messages to the default gateway who then find a similar ip address that you are looking for and sends it to that default gateway. Then that default gateway pings the computers on it's network until it finds the ip address and then the destination ip address sends a reply back to the sender once it reaches them. 
+
+3/3/26: Create an entry for configuring static routes so that you can use it as a reference for future labs.
+configuring static route: you have to put in commands for each router to make sure they are all connected to one another. If they aren't all connected to each other than they won't be able to ping each other/send messages to each other. In packet tracer: click on a router - go to CLI - type enter - type in the command "enable" - then "config terminal" - example of what you'd type next: 
+R2(config)#ip route 192.168.10.0 255.255.255.0 10.10.20.1 
+R2(config)#ip route 10.10.10.0 255.255.255.0 10.10.20.1 
+R2(config)#ip route 192.168.20.0 255.255.255.0 10.10.20.1 
