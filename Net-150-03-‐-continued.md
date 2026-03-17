@@ -19,3 +19,32 @@ R2(config)#ip route 192.168.20.0 255.255.255.0 10.10.20.1
 3/6/26: Include entry for "Static Routing" on Edge Routers: static routing is easier when there's only two routers and four networks. 
 Include any issues/troubleshooting steps
 I kept getting the ip route command wrong by putting in the wrong destination network and next hop. my teacher helped me identify what the next hop number was and helped me realize I was putting in the computer ip rather than the whole networks. 
+
+3/17/26: in the CLI tab you can press the up arrow key to show your previous command. it makes running the same command faster.
+commands used:
+R1:
+enable
+config terminal
+router rip
+version 2
+network 192.168.20.0
+network 10.10.10.0
+network 10.10.20.0
+
+R2:
+enable
+config terminal
+router rip
+version 2
+network 192.168.30.0
+network 10.10.20.0
+
+R3:
+enable
+config terminal
+router rip
+version 2
+network 192.168.10.0
+network 10.10.10.0
+
+
