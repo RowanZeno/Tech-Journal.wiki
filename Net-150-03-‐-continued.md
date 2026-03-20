@@ -47,4 +47,19 @@ version 2
 network 192.168.10.0
 network 10.10.10.0
 
+3/20/26:
+DHCP: dynamic host configuration protocol. DHCP have leases that only last a certain period of time. 
+DORA: discover, offer, request, acknowledgement. (4 step process) DHCP client to DHCP server. renewing and rebinding DHCP skips to request and acknowledgement. for rebinding it sends a request broadcast. 
+
+wild card mask is the opposite of a subnet mask. example: subnet:255.255.255.0 wild card mask:0.0.0.255
+
+9.2 lab:
+R2: CLI, enable, config terminal, router ospf 1, network 192.168.30.0 0.0.0.255 area 0, network 10.10.20.0 0.0.0.255 area 0
+
+R3:same basic commands, network 192.168.10.0 0.0.0.255 area 0, network 10.10.10.0 0.0.0.255 area 0
+
+R1:same basic commands, network 192.168.20.0 0.0.0.255 area 0, network 10.10.10.0 0.0.0.255 area 0, network 10.10.20.0 0.0.0.255 area 0
+
+command: show ip ospf neighbor. I had no trouble with this lab. 
+
 
