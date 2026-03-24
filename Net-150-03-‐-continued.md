@@ -62,4 +62,10 @@ R1:same basic commands, network 192.168.20.0 0.0.0.255 area 0, network 10.10.10.
 
 command: show ip ospf neighbor. I had no trouble with this lab. 
 
+3/24/26: lab 10.1
+How do you set the IP and subnet mask on different interfaces of a multilayer switch? You write different ones on different FastEthernets. 
+How do you enter simulation mode in Packet Tracer? You press the simulation button in the bottom right corner. 
+How do you set which types of packets you want to see in Simulation Mode? In event list you press edit filters and make sure the ones you want to see are on and the ones you don't want to see are off. 
+
+
 
