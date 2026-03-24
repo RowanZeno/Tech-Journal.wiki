@@ -67,5 +67,7 @@ How do you set the IP and subnet mask on different interfaces of a multilayer sw
 How do you enter simulation mode in Packet Tracer? You press the simulation button in the bottom right corner. 
 How do you set which types of packets you want to see in Simulation Mode? In event list you press edit filters and make sure the ones you want to see are on and the ones you don't want to see are off. 
 
-
+Document the use of "Simulation Mode": it's used to show where ping/data travels between different devices on a network. it helps looks for specific type of data.
+Document how to save configurations on routers: you go into the router, go to config, in settings press save which is next to NVRAM. 
+Enter useful Packet Tracer Tips/Tricks you pick up: when testing ping it most likely will fail at first but that doesn't mean your set up is wrong. try it again and it should succeed if you configured your devices correctly. 
 
