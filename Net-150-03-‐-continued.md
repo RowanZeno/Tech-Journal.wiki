@@ -71,3 +71,4 @@ Document the use of "Simulation Mode": it's used to show where ping/data travels
 Document how to save configurations on routers: you go into the router, go to config, in settings press save which is next to NVRAM. 
 Enter useful Packet Tracer Tips/Tricks you pick up: when testing ping it most likely will fail at first but that doesn't mean your set up is wrong. try it again and it should succeed if you configured your devices correctly. 
 
+3/27/26:
