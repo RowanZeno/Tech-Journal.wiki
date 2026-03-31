@@ -71,4 +71,10 @@ Document the use of "Simulation Mode": it's used to show where ping/data travels
 Document how to save configurations on routers: you go into the router, go to config, in settings press save which is next to NVRAM. 
 Enter useful Packet Tracer Tips/Tricks you pick up: when testing ping it most likely will fail at first but that doesn't mean your set up is wrong. try it again and it should succeed if you configured your devices correctly. 
 
-3/27/26:
+3/27/26: just worked on essay outline.
+
+3/31/26:
+Entry for creating VLANs on a switch: you assign each VLAN a number and name. you then give them one of the fastEthernets. in order to do those steps, you have to go into the config tab of the switch. there's VLAN database tab here you can add a VLAN. 
+Entry for configuring an interface as an Access port: Access port is default for the switch. 
+Entry for configuring an interface as a Trunk port: For a trunk port you just go to the gigabit/Ethernet and change access to trunk and then make sure your VLANs box is checked/on. 
+
